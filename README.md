@@ -16,13 +16,13 @@
 ### About me
 <img src="https://raw.githubusercontent.com/aryana-haghjoo/aryana-haghjoo.github.io/main/assets/img/photography/qasr-bahram-laser-pointer.jpg" width="26%" align="right" alt="Pointing out the Milky Way at Qasr-e Bahram, Kavir National Park, Iran: my first observing night">
 
-I'm a Ph.D. student in Astronomy at the **University of California, Riverside**, working at the intersection of galaxy evolution and machine learning with **Bahram Mobasher** and **Shoubaneh Hemmati** (Caltech/IPAC). I build physics-informed deep-learning models that sharpen low-resolution galaxy spectra, using survey data from **JWST**, **Euclid**, and the **Nancy Grace Roman Space Telescope**.
+I'm a Ph.D. student in Astronomy at the **University of California, Riverside**, working at the intersection of galaxy evolution and machine learning. I build physics-informed deep-learning models that sharpen low-resolution galaxy spectra, using survey data from **JWST**, **Euclid**, and the **Nancy Grace Roman Space Telescope**.
 
-Before UCR, I did my M.Sc. in Physics at **McGill University** with Jonathan Sievers and Oscar Hernandez, building an MCMC + Levenberg–Marquardt pipeline to estimate the astrophysical parameters of the **global 21cm signal** and look for hints of non-standard physics in the early universe. I did my B.Sc. at **Sharif University of Technology** in Tehran. Long before that, public observing nights (that's me at my first one, on the right) made me fall for astronomy.
+Before UCR, I did my M.Sc. in Physics at **McGill University**, building an MCMC + Levenberg–Marquardt pipeline to estimate the astrophysical parameters of the **global 21cm signal** and look for hints of non-standard physics in the early universe. I did my B.Sc. at **Sharif University of Technology** in Tehran. Long before that, public observing nights (that's me at my first one, on the right) made me fall for astronomy.
 
-I care about research software that other people can actually use: every project below has a DOI so it can be cited, and most of them install with `pip` or run right in your browser. I've also been a TA at three universities, most recently for Applied Machine Learning and Data Science at UCR.
+I care about research software that other people can actually use and I have a bunch of open-source softwares here.
 
-Outside research I'm usually planning the next road trip (17 countries, 4 continents, 13 US states so far), stopping for national parks and taking [photos](https://aryana-haghjoo.github.io/#photography) along the way.
+Outside research I'm usually planning my next trip. I have recently been more interested in road-tripping and stopping for national parks and taking [photos](https://aryana-haghjoo.github.io/#photography) along the way.
 
 <br clear="right">
 
